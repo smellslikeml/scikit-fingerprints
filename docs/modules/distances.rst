@@ -111,3 +111,14 @@ Bulk functions for matrices (pairwise similarities):
     bulk_sokal_sneath_2_binary_similarity
     bulk_tanimoto_binary_similarity
     bulk_tanimoto_count_similarity
+
+Aggregate (set) similarities
+----------------------------
+
+Average similarity of a whole set of fingerprints (iSIM):
+
+.. autosummary::
+    :nosignatures:
+    :toctree: generated/
+
+    isim
